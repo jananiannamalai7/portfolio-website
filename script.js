@@ -1,0 +1,1 @@
+alert("Welcome to Janani A's Portfolio Website!");
